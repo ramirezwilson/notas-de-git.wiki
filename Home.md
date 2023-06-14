@@ -7,3 +7,4 @@ Welcome to the notas-de-git wiki!
 
 [Escribame Aqui](Contact)
 
+[Instalaciones](Instalaciones)
